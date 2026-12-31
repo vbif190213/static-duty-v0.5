@@ -1,0 +1,10 @@
+{
+    "admin": {
+        "password": "240be518fabd2724ddb6f04eeb1da5967448d7e831c08c8fa822809f74c720a9",
+        "role": "administrator"
+    },
+    "vbif190213": {
+        "password": "7931aa2a1bed855457d1ddf6bc06ab4406a9fba0579045a4d6ff78f9c07c440f",
+        "role": "user"
+    }
+}
